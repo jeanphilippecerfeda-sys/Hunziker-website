@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Hunziker Sichtpackungen GmbH – Transparente PET-Verpackungen Schweiz</title>
+<meta name="description" content="Seit 1973: Massgeschneiderte Klarsichtverpackungen aus glasklaren PET-Folien. Stülpschachteln, Faltschachteln, Hüllen – termingerecht aus Rothrist."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0d1b2a;
+  --ink-60:rgba(13,27,42,.6);
+  --ink-30:rgba(13,27,42,.3);
+  --off:#f7f6f3;
+  --white:#ffffff;
+  --gold:#c9a84c;
+  --gold-light:#f5edda;
+  --blue:#1a3a6b;
+  --blue-mid:#2756a8;
+  --r:14px;
+  --r-sm:8px;
+  --r-full:999px;
+  --font-head:'Playfair Display',Georgia,serif;
+  --font-body:'Outfit',system-ui,sans-serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);color:var(--ink);background:var(--white);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+
+.container{max-width:1200px;margin:0 auto;padding:0 40px}
+@media(max-width:768px){.container{padding:0 20px}}
+
+/* NAV */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  padding:0 40px;height:72px;
+  display:flex;align-items:center;justify-content:space-between;
+  background:rgba(255,255,255,.95);backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(13,27,42,.08);
+  transition:box-shadow .3s;
+}
+header.scrolled{box-shadow:0 4px 24px rgba(13,27,42,.08)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-box{
+  width:40px;height:40px;border-radius:var(--r-sm);
+  background:var(--blue);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+.logo-box svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:1.8}
+.logo-text strong{display:block;font-family:var(--font-head);font-size:1rem;font-weight:600;color:var(--ink);line-height:1.2}
+.logo-text small{font-size:.68rem;color:var(--ink-60);font-weight:400;letter-spacing:.04em}
+nav{display:flex;align-items:center;gap:6px}
+nav a{
+  text-decoration:none;font-size:.875rem;font-weight:500;color:var(--ink-60);
+  padding:8px 14px;border-radius:var(--r-full);transition:color .2s,background .2s;
+}
+nav a:hover{color:var(--ink);background:rgba(13,27,42,.05)}
+.nav-cta{background:var(--blue)!important;color:#fff!important;padding:9px 20px!important;border-radius:var(--r-full)!important;font-weight:600!important;transition:background .2s!important}
+.nav-cta:hover{background:var(--blue-mid)!important;color:#fff!important}
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;border:none;background:none;padding:6px}
+.burger span{display:block;width:22px;height:1.5px;background:var(--ink);border-radius:2px}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:grid;grid-template-columns:1fr 1fr;
+  padding-top:72px;overflow:hidden;
+}
+.hero-left{
+  display:flex;flex-direction:column;justify-content:center;
+  padding:80px 64px 80px 40px;
+  background:var(--ink);position:relative;overflow:hidden;
+}
+.hero-left::after{
+  content:'';position:absolute;bottom:-200px;right:-200px;
+  width:500px;height:500px;
+  background:radial-gradient(circle,rgba(201,168,76,.10) 0%,transparent 65%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:.72rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:30px;
+}
+.hero-eyebrow::before{content:'';width:28px;height:1px;background:var(--gold)}
+.hero h1{
+  font-family:var(--font-head);
+  font-size:clamp(2.4rem,4vw,3.7rem);
+  line-height:1.07;color:#fff;margin-bottom:28px;font-weight:400;
+}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero-sub{font-size:1rem;line-height:1.82;color:rgba(255,255,255,.55);max-width:420px;margin-bottom:44px;font-weight:300}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:13px 26px;border-radius:var(--r-full);
+  font-size:.9rem;font-weight:600;text-decoration:none;
+  transition:all .2s;cursor:pointer;border:none;font-family:var(--font-body);
+}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:#b8943e;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:rgba(255,255,255,.65);border:1px solid rgba(255,255,255,.18)}
+.btn-ghost:hover{background:rgba(255,255,255,.07);color:#fff}
+.hero-stats{display:flex;gap:40px;margin-top:52px;padding-top:40px;border-top:1px solid rgba(255,255,255,.1);flex-wrap:wrap}
+.hero-stat strong{display:block;font-family:var(--font-head);font-size:2rem;color:#fff;font-weight:400;line-height:1;margin-bottom:4px}
+.hero-stat span{font-size:.72rem;color:rgba(255,255,255,.38);letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+.hero-right{position:relative;overflow:hidden}
+.hero-right img{width:100%;height:100%;object-fit:cover;display:block;min-height:600px}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(160deg,rgba(13,27,42,.25) 0%,rgba(13,27,42,.6) 100%)}
+.hero-tag{
+  position:absolute;bottom:32px;left:32px;right:32px;max-width:260px;
+  background:rgba(255,255,255,.1);backdrop-filter:blur(14px);
+  border:1px solid rgba(255,255,255,.18);border-radius:var(--r);padding:18px 22px;
+}
+.hero-tag p{font-size:.75rem;color:rgba(255,255,255,.55);margin-bottom:4px;letter-spacing:.06em;text-transform:uppercase;font-weight:500}
+.hero-tag strong{font-size:.95rem;color:#fff;font-weight:500;font-family:var(--font-head)}
+
+/* MARQUEE */
+.marquee-wrap{background:var(--gold);overflow:hidden;padding:14px 0}
+.marquee{display:flex;animation:marquee 28s linear infinite;width:max-content}
+.marquee-wrap:hover .marquee{animation-play-state:paused}
+.marquee-item{
+  display:flex;align-items:center;gap:20px;padding:0 32px;
+  font-size:.75rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--ink);white-space:nowrap;
+}
+.marquee-item::after{content:'◆';font-size:.45rem;opacity:.4}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* SECTIONS */
+section{padding:110px 0}
+.section-label{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:.72rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--blue-mid);margin-bottom:16px;
+}
+.section-label::before{content:'';width:24px;height:1px;background:var(--blue-mid)}
+h2.s-title{
+  font-family:var(--font-head);font-size:clamp(2rem,3.2vw,2.9rem);
+  line-height:1.1;color:var(--ink);margin-bottom:18px;font-weight:400;
+}
+h2.s-title em{font-style:italic}
+.s-sub{font-size:1rem;line-height:1.82;color:var(--ink-60);max-width:520px;font-weight:300}
+
+/* PRODUCTS */
+#produkte{background:var(--off)}
+.prod-header{display:grid;grid-template-columns:1fr auto;align-items:flex-end;gap:24px;margin-bottom:56px}
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto auto;gap:3px}
+.prod-card{position:relative;overflow:hidden;cursor:pointer;background:var(--ink)}
+.prod-card:first-child{grid-column:1/3}
+.prod-card:nth-child(4){grid-column:2/4}
+.prod-card img{width:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.25,.46,.45,.94),filter .5s;filter:brightness(.72)}
+.prod-card:first-child img{height:380px}
+.prod-card:nth-child(2) img,
+.prod-card:nth-child(3) img,
+.prod-card:nth-child(5) img{height:280px}
+.prod-card:nth-child(4) img{height:280px}
+.prod-card:hover img{transform:scale(1.055);filter:brightness(.55)}
+.prod-card-info{
+  position:absolute;bottom:0;left:0;right:0;padding:26px 28px;
+  background:linear-gradient(to top,rgba(13,27,42,.9) 0%,transparent 100%);
+  transform:translateY(6px);transition:transform .35s;
+}
+.prod-card:hover .prod-card-info{transform:translateY(0)}
+.prod-card-info h3{font-family:var(--font-head);font-size:1.3rem;font-weight:400;color:#fff;margin-bottom:6px}
+.prod-card-info p{font-size:.82rem;color:rgba(255,255,255,.58);line-height:1.55;font-weight:300}
+.prod-tag{
+  display:inline-block;background:var(--gold);color:var(--ink);
+  font-size:.67rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+  padding:4px 10px;border-radius:var(--r-full);margin-bottom:10px;
+}
+
+/* ABOUT */
+#ueber-uns{background:var(--white)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center}
+.about-imgs{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative}
+.about-img-a{grid-column:1/3;border-radius:var(--r);overflow:hidden}
+.about-img-a img{width:100%;height:auto;max-height:380px;object-fit:contain;object-position:top;display:block;background:#f0ede8}
+.about-img-b img,.about-img-c img{width:100%;height:180px;object-fit:cover;display:block;border-radius:var(--r)}
+.about-years{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  background:var(--gold);border-radius:var(--r);padding:20px 26px;text-align:center;
+  box-shadow:0 16px 48px rgba(13,27,42,.22);
+}
+.about-years strong{display:block;font-family:var(--font-head);font-size:2.8rem;color:var(--ink);line-height:1;font-weight:600}
+.about-years span{font-size:.7rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:rgba(13,27,42,.55)}
+.about-feats{margin-top:40px;display:flex;flex-direction:column;gap:26px}
+.feat{display:flex;gap:20px;align-items:flex-start}
+.feat-num{
+  width:44px;height:44px;border-radius:var(--r-sm);background:var(--off);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-head);font-size:1.05rem;color:var(--blue);flex-shrink:0;
+}
+.feat h4{font-size:.95rem;font-weight:600;color:var(--ink);margin-bottom:5px}
+.feat p{font-size:.86rem;color:var(--ink-60);line-height:1.65;font-weight:300}
+
+/* SERVICES */
+#leistungen{background:var(--ink)}
+#leistungen .section-label{color:var(--gold)}
+#leistungen .section-label::before{background:var(--gold)}
+#leistungen h2.s-title{color:#fff}
+#leistungen .s-sub{color:rgba(255,255,255,.45)}
+.srv-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  border:1px solid rgba(255,255,255,.07);border-radius:var(--r);overflow:hidden;margin-top:60px;
+}
+.srv-card{
+  padding:40px 32px;
+  border-right:1px solid rgba(255,255,255,.07);
+  border-bottom:1px solid rgba(255,255,255,.07);
+  position:relative;overflow:hidden;transition:background .25s;
+}
+.srv-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .38s;
+}
+.srv-card:hover{background:rgba(255,255,255,.04)}
+.srv-card:hover::before{transform:scaleX(1)}
+.srv-num{display:block;font-family:var(--font-head);font-size:3rem;font-weight:400;color:rgba(255,255,255,.05);line-height:1;margin-bottom:24px}
+.srv-card h3{font-size:.98rem;font-weight:600;color:#fff;margin-bottom:12px}
+.srv-card p{font-size:.86rem;color:rgba(255,255,255,.4);line-height:1.72;font-weight:300}
+
+/* PROCESS */
+#prozess{background:var(--off)}
+.process-steps{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid rgba(13,27,42,.1);border-radius:var(--r);overflow:hidden;margin-top:64px}
+.step{padding:40px 28px;border-right:1px solid rgba(13,27,42,.1);position:relative}
+.step:last-child{border-right:none}
+.step-n{font-family:var(--font-head);font-size:3.5rem;font-weight:400;color:rgba(13,27,42,.06);line-height:1;margin-bottom:20px}
+.step h3{font-size:.95rem;font-weight:600;color:var(--ink);margin-bottom:10px}
+.step p{font-size:.83rem;color:var(--ink-60);line-height:1.68;font-weight:300}
+.step-arrow{
+  position:absolute;top:40px;right:-10px;width:20px;height:20px;
+  background:var(--gold);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;z-index:1;
+}
+.step:last-child .step-arrow{display:none}
+.step-arrow svg{width:10px;height:10px;stroke:#fff;stroke-width:2.5;fill:none}
+
+/* CTA */
+.cta-banner{padding:100px 0;background:var(--blue);text-align:center;position:relative;overflow:hidden}
+.cta-banner::before{
+  content:'';position:absolute;top:-150px;left:50%;transform:translateX(-50%);
+  width:600px;height:600px;background:radial-gradient(circle,rgba(201,168,76,.12) 0%,transparent 65%);border-radius:50%;
+}
+.cta-banner .section-label{color:var(--gold);justify-content:center}
+.cta-banner .section-label::before{background:var(--gold)}
+.cta-banner h2{font-family:var(--font-head);font-size:clamp(2rem,3.5vw,3rem);color:#fff;font-weight:400;margin:0 auto 20px;max-width:700px;line-height:1.14}
+.cta-banner p{font-size:1rem;color:rgba(255,255,255,.5);max-width:480px;margin:0 auto 40px;line-height:1.78;font-weight:300}
+
+/* CONTACT */
+#kontakt{background:var(--white)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:80px;align-items:start}
+.c-details{margin-top:40px;display:flex;flex-direction:column;gap:22px}
+.c-row{display:flex;gap:16px;align-items:flex-start}
+.c-icon{width:42px;height:42px;border-radius:var(--r-sm);background:var(--off);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.c-icon svg{width:18px;height:18px;stroke:var(--blue);fill:none;stroke-width:1.8}
+.c-row h4{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-30);margin-bottom:5px}
+.c-row p,.c-row a{font-size:.9rem;color:var(--ink);text-decoration:none;line-height:1.6}
+.c-row a:hover{color:var(--blue-mid)}
+.contact-form{background:var(--off);border-radius:var(--r);padding:44px}
+.form-title{font-family:var(--font-head);font-size:1.6rem;font-weight:400;color:var(--ink);margin-bottom:32px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-60);margin-bottom:8px}
+.field input,.field select,.field textarea{
+  width:100%;padding:13px 16px;background:var(--white);
+  border:1px solid rgba(13,27,42,.12);border-radius:var(--r-sm);
+  font-family:var(--font-body);font-size:.9rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;outline:none;appearance:none;
+}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(26,58,107,.1)}
+.field textarea{min-height:110px;resize:vertical}
+.form-btn{
+  width:100%;padding:14px;border-radius:var(--r-full);
+  background:var(--ink);color:#fff;border:none;cursor:pointer;
+  font-family:var(--font-body);font-size:.92rem;font-weight:600;
+  display:flex;align-items:center;justify-content:center;gap:8px;transition:background .2s,transform .15s;
+}
+.form-btn:hover{background:var(--blue);transform:translateY(-1px)}
+.form-note{text-align:center;font-size:.76rem;color:var(--ink-30);margin-top:12px}
+
+/* FOOTER */
+footer{background:var(--ink);padding:56px 40px 32px}
+.foot-inner{max-width:1200px;margin:0 auto}
+.foot-top{display:flex;align-items:flex-start;justify-content:space-between;gap:48px;flex-wrap:wrap;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.08)}
+.foot-brand .logo-mark{display:inline-flex;width:34px;height:34px;border-radius:var(--r-sm);background:var(--blue);align-items:center;justify-content:center;vertical-align:middle;margin-right:10px}
+.foot-brand .logo-mark svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:1.8}
+.foot-brand span{font-family:var(--font-head);font-size:1.05rem;color:#fff;vertical-align:middle}
+.foot-brand p{font-size:.84rem;color:rgba(255,255,255,.3);max-width:260px;margin-top:16px;line-height:1.72;font-weight:300}
+.foot-col h5{font-size:.7rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:rgba(255,255,255,.25);margin-bottom:16px}
+.foot-col a{display:block;font-size:.875rem;color:rgba(255,255,255,.45);text-decoration:none;margin-bottom:10px;transition:color .2s}
+.foot-col a:hover{color:#fff}
+.foot-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:28px}
+.foot-bottom p{font-size:.8rem;color:rgba(255,255,255,.22)}
+
+/* REVEAL */
+.reveal{opacity:1;transform:none;transition:opacity .7s ease,transform .7s ease}
+.reveal.hidden{opacity:0;transform:translateY(26px)}
+.reveal.in{opacity:1;transform:none}
+.reveal-d1{transition-delay:.12s}
+.reveal-d2{transition-delay:.22s}
+.reveal-d3{transition-delay:.32s}
+
+/* MOBILE NAV */
+.mobile-nav{
+  display:none;position:fixed;top:72px;left:0;right:0;
+  background:var(--white);border-bottom:1px solid rgba(13,27,42,.08);
+  flex-direction:column;padding:16px 24px;gap:4px;z-index:190;
+  box-shadow:0 8px 32px rgba(13,27,42,.1);
+}
+.mobile-nav.open{display:flex}
+.mobile-nav a{padding:12px 0;font-size:1rem;font-weight:500;color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(13,27,42,.06);transition:color .2s}
+.mobile-nav a:last-child{border-bottom:none}
+.mobile-nav a:hover{color:var(--blue)}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+  .prod-grid{grid-template-columns:1fr 1fr}
+  .prod-card:first-child{grid-column:1/3}
+  .prod-card:nth-child(4){grid-column:auto}
+  .srv-grid{grid-template-columns:1fr 1fr}
+  .process-steps{grid-template-columns:1fr 1fr}
+  .about-grid{gap:60px}
+}
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr}
+  .hero-left{padding:60px 20px}
+  .hero-right{height:340px}
+  .hero-right img{min-height:340px}
+  .about-grid{grid-template-columns:1fr}
+  .about-imgs{display:none}
+  .contact-grid{grid-template-columns:1fr}
+  .prod-grid{grid-template-columns:1fr}
+  .prod-card:first-child,.prod-card:nth-child(4){grid-column:auto}
+  .srv-grid{grid-template-columns:1fr}
+  .process-steps{grid-template-columns:1fr}
+  .step{border-right:none;border-bottom:1px solid rgba(13,27,42,.1)}
+  .step-arrow{display:none}
+  .field-row{grid-template-columns:1fr}
+  nav a:not(.nav-cta){display:none}
+  .burger{display:flex}
+  header{padding:0 20px}
+  .foot-top{flex-direction:column;gap:32px}
+  .contact-form{padding:28px 20px}
+  .hero-stats{gap:24px}
+}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <a href="#" class="logo">
+    <div class="logo-box">
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1" opacity=".5"/><rect x="3" y="14" width="7" height="7" rx="1" opacity=".5"/><rect x="14" y="14" width="7" height="7" rx="1" opacity=".75"/></svg>
+    </div>
+    <div class="logo-text">
+      <strong>Hunziker</strong>
+      <small>Sichtpackungen GmbH</small>
+    </div>
+  </a>
+  <nav>
+    <a href="#produkte">Produkte</a>
+    <a href="#ueber-uns">Über uns</a>
+    <a href="#leistungen">Leistungen</a>
+    <a href="#prozess">Ablauf</a>
+    <a href="#kontakt" class="nav-cta">Anfrage stellen</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Menü öffnen">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#produkte" onclick="closeMob()">Produkte</a>
+  <a href="#ueber-uns" onclick="closeMob()">Über uns</a>
+  <a href="#leistungen" onclick="closeMob()">Leistungen</a>
+  <a href="#prozess" onclick="closeMob()">Ablauf</a>
+  <a href="#kontakt" onclick="closeMob()" style="color:var(--blue);font-weight:600">Anfrage stellen →</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">Schweizer Qualität seit 1973</div>
+    <h1>Verpackungen,<br>die Ihr Produkt<br><em>in Szene setzen.</em></h1>
+    <p class="hero-sub">Massgeschneiderte Klarsichtverpackungen aus glasklaren PET-Folien. Für Confiserie, Kosmetik, Kerzen und mehr – termingerecht aus Rothrist.</p>
+    <div class="hero-actions">
+      <a href="#kontakt" class="btn btn-gold">Offerte anfragen</a>
+      <a href="#produkte" class="btn btn-ghost">Produkte ansehen</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><strong>50+</strong><span>Jahre Erfahrung</span></div>
+      <div class="hero-stat"><strong>2. Gen.</strong><span>Familienunternehmen</span></div>
+      <div class="hero-stat"><strong>CH</strong><span>Eigene Produktion</span></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img
+      src="https://www.hunziker-sichtpackungen.ch/view/hunziker-sichtpackungen.ch/images/multigallery/Startseite/Slide/209188/pic_209188.jpg?width=1920&height=902.82131661442&extension=jpg&transform=crop&background=ffffffff&imageTimestamp=1449819265&is_published=false&sec_srv=d284a838"
+      alt="Transparente PET-Verpackungen – Glasklare Geschenkboxen"
+      loading="eager"
+    />
+    <div class="hero-overlay"></div>
+    <div class="hero-tag">
+      <p>Unsere Spezialität</p>
+      <strong>Glasklare PET-Verpackungen</strong>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee">
+    <span class="marquee-item">Stülpschachteln</span>
+    <span class="marquee-item">Faltschachteln</span>
+    <span class="marquee-item">Transparente Deckel</span>
+    <span class="marquee-item">Hüllen &amp; Zylinder</span>
+    <span class="marquee-item">Siebdruck</span>
+    <span class="marquee-item">Offsetdruck</span>
+    <span class="marquee-item">Kleinserien</span>
+    <span class="marquee-item">Massanfertigung</span>
+    <span class="marquee-item">Stülpschachteln</span>
+    <span class="marquee-item">Faltschachteln</span>
+    <span class="marquee-item">Transparente Deckel</span>
+    <span class="marquee-item">Hüllen &amp; Zylinder</span>
+    <span class="marquee-item">Siebdruck</span>
+    <span class="marquee-item">Offsetdruck</span>
+    <span class="marquee-item">Kleinserien</span>
+    <span class="marquee-item">Massanfertigung</span>
+  </div>
+</div>
+
+<!-- PRODUKTE -->
+<section id="produkte">
+  <div class="container">
+    <div class="prod-header reveal">
+      <div>
+        <div class="section-label">Unser Sortiment</div>
+        <h2 class="s-title">Verpackungen für<br><em>jeden Anlass</em></h2>
+      </div>
+      <a href="#kontakt" class="btn" style="background:var(--ink);color:#fff;flex-shrink:0;align-self:flex-end">Beratung anfragen</a>
+    </div>
+  </div>
+  <div style="max-width:1200px;margin:0 auto;padding:0 40px">
+    <div class="prod-grid reveal">
+
+      <div class="prod-card">
+        <img
+          src="https://www.hunziker-sichtpackungen.ch/view/hunziker-sichtpackungen.ch/images/multigallery/Produkte/ST%25DCLPSCHACHTELN/204227/pic_204227.jpg?width=480&height=360&extension=jpg&transform=crop&background=ffffffff&imageTimestamp=1447755067&is_published=false&sec_srv=d284a838"
+          alt="Stülpschachteln – transparente PET-Schachteln für Pralinen und Geschenke"
+          loading="lazy"
+        />
+        <div class="prod-card-info">
+          <div class="prod-tag">Bestseller</div>
+          <h3>Stülpschachteln</h3>
+          <p>Klassische Klarsichtschachteln mit Deckel – die elegante Präsentation für Pralinen, Confiserie und Geschenke.</p>
+        </div>
+      </div>
+
+      <div class="prod-card">
+        <img
+          src="https://www.hunziker-sichtpackungen.ch/view/hunziker-sichtpackungen.ch/images/multigallery/Produkte/FALTSCHACHTELN/204225/pic_204225.jpg?width=480&height=360&extension=jpg&transform=crop&background=ffffffff&imageTimestamp=1447754585&is_published=false&sec_srv=d284a838"
+          alt="Faltschachteln aus transparentem PET"
+          loading="lazy"
+        />
+        <div class="prod-card-info">
+          <h3>Faltschachteln</h3>
+          <p>Individuelle Verschlusssysteme, massgeschneidert nach Ihren Vorgaben.</p>
+        </div>
+      </div>
+
+      <div class="prod-card">
+        <img
+          src="https://www.hunziker-sichtpackungen.ch/view/hunziker-sichtpackungen.ch/images/multigallery/Produkte/DECKEL/201028/pic_201028.jpg?width=480&height=360&extension=jpg&transform=crop&background=ffffffff&imageTimestamp=1446128769&is_published=false&sec_srv=d284a838"
+          alt="Transparente Deckel und Zuschnitte aus PET"
+          loading="lazy"
+        />
+        <div class="prod-card-info">
+          <h3>Deckel &amp; Zuschnitte</h3>
+          <p>Passgenau für Ihre bestehenden Behälter oder als Standalone-Lösung.</p>
+        </div>
+      </div>
+
+      <div class="prod-card">
+        <img
+          src="https://www.hunziker-sichtpackungen.ch/view/hunziker-sichtpackungen.ch/images/multigallery/Produkte/H%25DCLLEN/201030/pic_201030.jpg?width=480&height=360&extension=jpg&transform=crop&background=ffffffff&imageTimestamp=1446128783&is_published=false&sec_srv=d284a838"
+          alt="Klarsichthüllen und Zylinder aus transparentem PET"
+          loading="lazy"
+        />
+        <div class="prod-card-info">
+          <h3>Hüllen &amp; Zylinder</h3>
+          <p>Rundzylinder für Kerzen, Kosmetik und zylindrische Produkte – auch mit Sieb- oder Offsetdruck.</p>
+        </div>
+      </div>
+
+      <div class="prod-card">
+        <img
+          src="https://www.hunziker-sichtpackungen.ch/view/hunziker-sichtpackungen.ch/images/multigallery/Produkte/DRUCKVEREDELUNG/422070/pic_422070.jpg?width=480&height=360&extension=jpg&transform=crop&background=ffffffff&imageTimestamp=1525779247&is_published=false&sec_srv=d284a838"
+          alt="Druckveredelung – Sieb- und Offsetdruck auf transparenten Verpackungen"
+          loading="lazy"
+        />
+        <div class="prod-card-info">
+          <div class="prod-tag">Auf Anfrage</div>
+          <h3>Druckveredelung</h3>
+          <p>Sieb- und Offsetdruck direkt auf Ihre Verpackung – für Logos, Motive und individuelle Markenpräsenz.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ÜBER UNS -->
+<section id="ueber-uns">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-imgs reveal">
+        <div class="about-img-a">
+          <img src="https://www.hunziker-sichtpackungen.ch/view/data/3675/Hunziker%20Beat%20Portrait.jpg" alt="Beat Hunziker – Inhaber Hunziker Sichtpackungen GmbH" loading="lazy"/>
+        </div>
+        <div class="about-img-b">
+          <img src="https://www.hunziker-sichtpackungen.ch/view/data/3675/Lieferwagen.jpg" alt="Hunziker Lieferwagen – eigener Lieferservice" loading="lazy"/>
+        </div>
+        <div class="about-img-c">
+          <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?w=500&q=80&auto=format&fit=crop" alt="Lager und Produktion Hunziker Sichtpackungen" loading="lazy"/>
+        </div>
+        <div class="about-years">
+          <strong>50+</strong>
+          <span>Jahre Erfahrung</span>
+        </div>
+      </div>
+
+      <div class="reveal reveal-d1">
+        <div class="section-label">Über uns</div>
+        <h2 class="s-title">Ein Familienunternehmen.<br><em>Zwei Generationen.<br>Eine Leidenschaft.</em></h2>
+        <p class="s-sub">Die Hunziker Sichtpackungen GmbH steht seit 1973 für transparente Verpackungen aus glasklaren PET-Folien. Beat Hunziker führt das Unternehmen in zweiter Generation – mit dem gleichen Anspruch wie von Beginn an: Qualität ist keine Option, sondern eine Selbstverständlichkeit.</p>
+        <div class="about-feats">
+          <div class="feat">
+            <div class="feat-num">01</div>
+            <div>
+              <h4>Zentraler Standort Schweiz</h4>
+              <p>Direkt am Autobahnkreuz A1/A2 in Rothrist – kurze Wege, schnelle Lieferung in die ganze Schweiz.</p>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="feat-num">02</div>
+            <div>
+              <h4>Massgeschneiderte Lösungen</h4>
+              <p>Ob Kleinserie oder Grossproduktion – wir entwickeln die passende Verpackung für Ihr Produkt.</p>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="feat-num">03</div>
+            <div>
+              <h4>Eigener Lieferservice</h4>
+              <p>Mit unserem Lieferdienst garantieren wir termingerechte Zustellung direkt zu Ihnen.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEISTUNGEN -->
+<section id="leistungen">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Was wir bieten</div>
+      <h2 class="s-title" style="color:#fff">Alles aus<br><em>einer Hand.</em></h2>
+      <p class="s-sub">Von der Entwicklung bis zur Auslieferung – wir begleiten Ihr Projekt in jedem Schritt.</p>
+    </div>
+    <div class="srv-grid reveal">
+      <div class="srv-card"><span class="srv-num">01</span><h3>PET-Verarbeitung</h3><p>Glasklare PET-Folien in höchster Qualität. UV-stabil, lebensmittelecht und vollständig recycelbar.</p></div>
+      <div class="srv-card"><span class="srv-num">02</span><h3>Stanzen &amp; Schneiden</h3><p>Präzises Stanzen jeglicher Geometrien – auch Sonderformen und Prototypen auf Anfrage.</p></div>
+      <div class="srv-card"><span class="srv-num">03</span><h3>Siebdruck</h3><p>Hochwertiger Siebdruck direkt auf Ihre Verpackung – strahlende Farben, langlebige Resultate.</p></div>
+      <div class="srv-card"><span class="srv-num">04</span><h3>Offsetdruck</h3><p>Feinste Druckqualität im Offsetverfahren – ideal für detailreiche Motive und grössere Auflagen.</p></div>
+      <div class="srv-card"><span class="srv-num">05</span><h3>Kleinserien</h3><p>Auch kostengünstige Kleinserien sind kein Problem. Flexibilität ist unser Markenzeichen.</p></div>
+      <div class="srv-card"><span class="srv-num">06</span><h3>Eigene Logistik</h3><p>Mit unserem Lieferservice direkt zu Ihnen – pünktlich, sicher, schweizweit zuverlässig.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROZESS -->
+<section id="prozess">
+  <div class="container">
+    <div class="reveal" style="max-width:540px;margin:0 auto;text-align:center">
+      <div class="section-label" style="justify-content:center">Unser Ablauf</div>
+      <h2 class="s-title">Vom Entwurf zur<br><em>fertigen Verpackung</em></h2>
+    </div>
+    <div class="process-steps reveal">
+      <div class="step">
+        <div class="step-n">01</div>
+        <h3>Beratung</h3>
+        <p>Sie schildern uns Ihr Projekt und Ihre Anforderungen. Wir hören zu und beraten Sie kompetent und unverbindlich.</p>
+        <div class="step-arrow"><svg viewBox="0 0 12 12"><path d="M2 6h8M6 2l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      </div>
+      <div class="step">
+        <div class="step-n">02</div>
+        <h3>Entwicklung</h3>
+        <p>Wir entwickeln den optimalen Zuschnitt und erstellen ein Muster zur Freigabe – bevor die Produktion startet.</p>
+        <div class="step-arrow"><svg viewBox="0 0 12 12"><path d="M2 6h8M6 2l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      </div>
+      <div class="step">
+        <div class="step-n">03</div>
+        <h3>Produktion</h3>
+        <p>Nach Ihrer Freigabe beginnt die Fertigung – sauber, präzise und termingerecht in unserem Betrieb in Rothrist.</p>
+        <div class="step-arrow"><svg viewBox="0 0 12 12"><path d="M2 6h8M6 2l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      </div>
+      <div class="step">
+        <div class="step-n">04</div>
+        <h3>Lieferung</h3>
+        <p>Mit unserem eigenen Lieferservice bringen wir Ihre Bestellung direkt und termingerecht an Ihren Standort.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-banner reveal">
+  <div class="container" style="position:relative;z-index:1">
+    <div class="section-label" style="justify-content:center">Bereit zu starten?</div>
+    <h2>Lassen Sie uns Ihre nächste<br>Verpackung gemeinsam entwickeln.</h2>
+    <p>Schildern Sie uns Ihr Projekt – wir melden uns innerhalb von 1–2 Werktagen mit einem konkreten Angebot.</p>
+    <div style="display:flex;justify-content:center">
+      <a href="#kontakt" class="btn btn-gold">Jetzt Offerte anfordern</a>
+    </div>
+  </div>
+</div>
+
+<!-- KONTAKT -->
+<section id="kontakt">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="section-label">Kontakt</div>
+        <h2 class="s-title">Wir freuen uns<br><em>von Ihnen zu hören.</em></h2>
+        <p class="s-sub">Haben Sie Fragen zu unseren Produkten oder möchten Sie ein Angebot einholen? Kontaktieren Sie uns direkt.</p>
+        <div class="c-details">
+          <div class="c-row">
+            <div class="c-icon"><svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
+            <div><h4>Adresse</h4><p>Galliweg 9<br>CH-4852 Rothrist<br><small style="color:var(--ink-60)">Am Autobahnkreuz A1/A2</small></p></div>
+          </div>
+          <div class="c-row">
+            <div class="c-icon"><svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></div>
+            <div><h4>E-Mail</h4><a href="/cdn-cgi/l/email-protection#f79e999198b79f82998d9e9c9285da849e949f838796949c8299909299d9949f"><span class="__cf_email__" data-cfemail="31585f575e7159445f4b585a54431c42585259454150525a445f56545f1f5259">[email&#160;protected]</span></a></div>
+          </div>
+          <div class="c-row">
+            <div class="c-icon"><svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+            <div><h4>Antwortzeit</h4><p>Innerhalb von 1–2 Werktagen</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form reveal reveal-d1">
+        <p class="form-title">Offerte anfragen</p>
+        <div class="field-row">
+          <div class="field"><label>Vorname</label><input type="text" placeholder="Max"/></div>
+          <div class="field"><label>Nachname</label><input type="text" placeholder="Muster"/></div>
+        </div>
+        <div class="field"><label>E-Mail</label><input type="email" placeholder="max@firma.ch"/></div>
+        <div class="field"><label>Unternehmen</label><input type="text" placeholder="Muster AG"/></div>
+        <div class="field">
+          <label>Produktkategorie</label>
+          <select>
+            <option value="">Bitte wählen …</option>
+            <option>Stülpschachteln</option>
+            <option>Faltschachteln</option>
+            <option>Deckel</option>
+            <option>Hüllen / Zylinder</option>
+            <option>Fensterzuschnitte</option>
+            <option>Druck / Veredelung</option>
+            <option>Sonstiges / Sonderanfertigung</option>
+          </select>
+        </div>
+        <div class="field"><label>Ihre Nachricht</label><textarea placeholder="Beschreiben Sie kurz Ihr Projekt – Menge, Masse, besondere Anforderungen …"></textarea></div>
+        <button class="form-btn" onclick="submitForm(this)">
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+          Anfrage absenden
+        </button>
+        <p class="form-note">Ihre Daten werden vertraulich behandelt.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div>
+          <span class="logo-mark"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1" opacity=".5"/><rect x="3" y="14" width="7" height="7" rx="1" opacity=".5"/><rect x="14" y="14" width="7" height="7" rx="1" opacity=".75"/></svg></span>
+          <span>Hunziker Sichtpackungen GmbH</span>
+        </div>
+        <p>Hersteller transparenter PET-Verpackungen seit 1973. Familienunternehmen in zweiter Generation. Rothrist, Schweiz.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Produkte</h5>
+        <a href="#produkte">Stülpschachteln</a>
+        <a href="#produkte">Faltschachteln</a>
+        <a href="#produkte">Deckel &amp; Hüllen</a>
+        <a href="#produkte">Zylinder</a>
+        <a href="#produkte">Sonderzuschnitte</a>
+      </div>
+      <div class="foot-col">
+        <h5>Leistungen</h5>
+        <a href="#leistungen">PET-Verarbeitung</a>
+        <a href="#leistungen">Siebdruck</a>
+        <a href="#leistungen">Offsetdruck</a>
+        <a href="#leistungen">Kleinserien</a>
+        <a href="#leistungen">Lieferservice</a>
+      </div>
+      <div class="foot-col">
+        <h5>Unternehmen</h5>
+        <a href="#ueber-uns">Über uns</a>
+        <a href="#prozess">Unser Ablauf</a>
+        <a href="#kontakt">Kontakt</a>
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2025 Hunziker Sichtpackungen GmbH · Galliweg 9 · CH-4852 Rothrist</p>
+      <p>Alle Rechte vorbehalten</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+const hdr=document.getElementById('hdr');
+window.addEventListener('scroll',()=>{hdr.classList.toggle('scrolled',window.scrollY>20)},{passive:true});
+
+const burger=document.getElementById('burger');
+const mob=document.getElementById('mobileNav');
+burger.addEventListener('click',()=>mob.classList.toggle('open'));
+function closeMob(){mob.classList.remove('open')}
+
+const obs=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.remove('hidden');
+      e.target.classList.add('in');
+      obs.unobserve(e.target);
+    }
+  });
+},{threshold:0.06});
+document.querySelectorAll('.reveal').forEach(el=>{
+  el.classList.add('hidden');
+  obs.observe(el);
+});
+
+function submitForm(btn){
+  const orig=btn.innerHTML;
+  btn.innerHTML='&#10003; Vielen Dank – wir melden uns bald!';
+  btn.style.background='#2d7a4f';
+  setTimeout(()=>{btn.innerHTML=orig;btn.style.background=''},4500);
+}
+</script>
+</body>
+</html>
